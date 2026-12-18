@@ -1,0 +1,23 @@
+VCD info: dumpfile results/waves.vcd opened for output.
+[T01] PASS  in=0000 expected=0 observed=0
+[T02] PASS  in=0001 expected=0 observed=0
+[T03] PASS  in=0010 expected=0 observed=0
+[T04] PASS  in=0011 expected=0 observed=0
+[T05] PASS  in=0100 expected=0 observed=0
+[T06] PASS  in=0101 expected=0 observed=0
+[T07] PASS  in=0110 expected=0 observed=0
+[T08] PASS  in=0111 expected=1 observed=1
+[T09] PASS  in=1000 expected=0 observed=0
+[T10] PASS  in=1001 expected=0 observed=0
+[T11] PASS  in=1010 expected=0 observed=0
+[T12] PASS  in=1011 expected=0 observed=0
+[T13] PASS  in=1100 expected=0 observed=0
+[T14] PASS  in=1101 expected=0 observed=0
+[T15] PASS  in=1110 expected=0 observed=0
+[T16] PASS  in=1111 expected=0 observed=0
+[S01] PASS  in=0111 expected=1 observed=1
+[S02] PASS  in=011x expected=x observed=x
+[S03] constraint violation: input not a 1-bit 0/1/x value -> REJECTED
+[S03] PASS  in=0121 expected=REJECT observed=REJECT
+SUMMARY: total=19 pass=19 fail=0
+tb/tb_controller.v:67: $finish called at 180000 (1ps)

@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (reset=0,enable=1,a=1,b=1)",1,1,PASS,"results/sim_log.txt + observed_output.csv: case T08 in(reset,enable,a,b)=(0,1,1,1) expected=1 observed=1"
+T02,Missing or empty input (input_b empty -> X),x,x,PASS,"results/sim_log.txt + observed_output.csv: case S02 in(reset,enable,a,b)=(0,1,1,x) expected=x observed=x"
+T03,"Constraint violation (input_a=2, not 1-bit)",REJECT,REJECT,PASS,"results/sim_log.txt + observed_output.csv: case S03 in(reset,enable,a,b)=(0,1,2,1) expected=REJECT observed=REJECT"
+T04,Full 16-row practice truth table,16/16 PASS,16/16 PASS,PASS,results/observed_output.csv rows T01-T16
+T05,Independent Python model cross-check,0 mismatches,0 mismatches over 17 vectors,PASS,scripts/make_validation.py
